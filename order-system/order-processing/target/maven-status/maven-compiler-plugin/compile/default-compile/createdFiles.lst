@@ -1,0 +1,4 @@
+com\shop\processing\OrderProcessingException.class
+com\shop\processing\OrderProcessor.class
+com\shop\processing\internal\OrderValidator.class
+module-info.class

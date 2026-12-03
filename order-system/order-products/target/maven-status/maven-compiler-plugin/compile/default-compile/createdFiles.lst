@@ -1,0 +1,6 @@
+com\shop\products\Clothing$ClothingBuilder.class
+com\shop\products\Electronics$ElectronicsBuilder.class
+module-info.class
+com\shop\products\Clothing.class
+com\shop\products\Electronics.class
+com\shop\products\Product.class
